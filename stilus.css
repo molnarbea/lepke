@@ -1,0 +1,74 @@
+*{
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+body{
+    background-image: url(hatterem1.jpg);
+}
+#fotartalom{
+    width: 40%;
+    background-color: rgb(43, 90, 92);
+    padding: 25px;
+}
+h1{
+    text-align: center;
+    margin-top: 15px;
+}
+#nappal1{
+    clear: both;
+}
+#nappal1 img{
+    float: right;
+    height: 150px;
+    width: auto;
+    border-color: white;
+    border-style: solid;
+    padding: 5px;
+    margin: 10px;
+}
+#nappal1 p{
+    text-align: justify;
+    font-size: large;
+}
+#nappal2{
+    clear: both;
+    border-bottom-style: dashed;
+    border-bottom-width: 1px;
+    border-top-style: dashed;
+    border-top-width: 1px;
+    padding-bottom: 80px;
+}
+#nappal2 p{
+    text-align: justify;
+    font-size: large;
+}
+#nappal2 img{
+    float: left;
+    height: 150px;
+    width: auto;
+    border-color: white;
+    border-style: solid;
+    padding: 5px;
+    margin: 10px;
+}
+#ejjel{
+    clear: both;
+    border-bottom-style: dashed;
+    border-bottom-width: 1px;
+}
+#ejjel p{
+    text-align: justify;
+    font-size: large;
+}
+#ejjel img{
+    float: right;
+    height: 150px;
+    width: auto;
+    border-color: white;
+    border-style: solid;
+    padding: 5px;
+    margin: 10px;
+}
